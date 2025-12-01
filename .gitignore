@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# 大模型、大中间产物
+models/
+*.safetensors
+*.pt
+*.pth
+*.npy
+*.npz
+*.pkl
+
+# 数据和日志（按你项目情况调整）
+data/
+logs/
+git branch -M main
